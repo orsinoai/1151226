@@ -1,0 +1,157 @@
+<!doctype html><html lang=zh-Hant><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>熔流議會 • 四席鑄造桌遊</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 46% 36%,#1c3140,#0b141e 65%);color:#f4ebd9;font:15px/1.55 system-ui,"Microsoft JhengHei",sans-serif;min-height:100vh}main,header{max-width:1440px;margin:auto;padding:18px 3vw}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}header{border-bottom:1px solid #35414c}h1,h2,h3,p{margin:0}h1{font: bold 25px serif;letter-spacing:4px}h2{font-size:21px}h3{font-size:16px}small,.sub{font-size:13px;color:#a9bdcc}strong,.gold{color:#ffc16c}i{font-style:normal;color:#77dfd1}button,select{background:#223240;color:inherit;border:1px solid #465767;border-radius:9px;padding:9px 14px;font:inherit;cursor:pointer;touch-action:manipulation}button:hover:enabled{border-color:#ffbf68;filter:brightness(1.18)}button:disabled{opacity:.34;cursor:default}button:active:enabled{transform:translateY(1px)}.cta{background:linear-gradient(#ffca77,#ed9649);color:#291911;font-weight:800;width:100%;border-color:#ffc076;font-size:17px;padding:13px}.layout{display:grid;grid-template-columns:238px 1fr 310px;gap:18px;align-items:start}.panel,dialog{padding:18px;border-radius:16px;background:#111e2aec;border:1px solid #354653;box-shadow:0 12px 28px #0002}.brand{display:flex;gap:12px;align-items:center}.en{font: bold 10px monospace;letter-spacing:3px;color:#e9af6d}.round{margin:3px 0 21px}.track{display:flex;gap:12px}.dot{border:1px solid #526677;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;color:#9ab0c5;font:bold 14px monospace}.on{background:#ffbc67;color:#1c2230;box-shadow:0 0 20px #ff983447}.done{color:#74d8ce;border-color:#74d8ce}.guild{padding:13px 10px;margin-top:12px;border:1px solid #354655;border-radius:10px;background:#1a2936}.mine{border-color:#ba8a50;background:#322d28}.seal{width:39px;height:43px;flex-shrink:0;clip-path:polygon(50% 0,100% 22%,92% 78%,50% 100%,8% 78%,0 22%);display:grid;place-items:center;font-size:24px;background:var(--c);color:#15232f}.num{font: bold 22px monospace}.tags{display:flex;gap:6px;margin-top:10px}.tags span{font:13px system-ui;padding:3px 7px;background:#08141e70;border-radius:5px;flex:1;text-align:center}.board{min-width:0;position:relative;text-align:center;background:radial-gradient(ellipse,#36465844,transparent 68%)}.board svg{width:100%;display:block;margin:auto;max-height:510px}.board h2{font: bold 26px serif;letter-spacing:3px;margin:6px}.card{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #304150}.card .seal{clip-path:none;border-radius:11px;background:#243847;color:var(--c);height:46px;width:46px}.fill{flex:1}.control{display:flex;align-items:center;gap:9px;font-size:18px;font-weight:700}.control button{width:33px;height:36px;padding:0;font-size:21px}.note{font-size:13px;line-height:1.75;color:#bbcbd4;margin:12px 0}.bar{height:7px;display:flex;gap:4px;margin:10px 0}.bar b{flex:1;border-radius:4px;background:#304453}.bar .lit{background:#ffb357}.bar .cool{background:#62d4c2}.forecast{background:#0a1621;border-radius:10px;padding:12px;margin:14px 0}.bottom{margin-top:18px}.bottom button{font-size:14px}.heat{max-width:470px;margin:auto;text-align:left;background:#0e1c28aa;border:1px solid #344654;border-radius:12px;padding:12px 18px}dialog{color:inherit;width:min(94%,700px);max-height:90dvh;padding:25px;background:#142331}dialog::backdrop{background:#040b13bd;backdrop-filter:blur(5px)}dialog p,dialog h3{margin:13px 0}dialog h3{color:#ffbd6f}table{width:100%;border-collapse:collapse;font-size:14px;text-align:center}td,th{padding:9px 3px;border-bottom:1px solid #344859}th{color:#9fb5c7;font-size:13px}.stream{animation:flow 2s linear infinite}@keyframes flow{to{stroke-dashoffset:-38}}.help{color:#92ded4;background:none;border:none;font-size:13px;padding:6px}.log{margin:12px 0;padding:12px;background:#0d1924;border-radius:9px}.log button{padding:6px 10px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}summary{cursor:pointer;color:#92ded4;margin:10px 0}#hint{color:#ffc67d}
+@media(max-width:1100px){.layout{grid-template-columns:1fr 300px}.left{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:9px;padding:9px}.left>div:first-child,.left>.note{display:none}.guild{margin:0}.board{align-self:center}}
+@media(max-width:720px){.layout{display:flex;flex-direction:column;gap:12px}.layout>*{width:100%}.left{grid-template-columns:repeat(2,1fr);gap:5px;background:none;padding:0;border:none}.guild{padding:7px}.guild .seal{width:28px;height:32px;font-size:18px}.guild small,.en,.brand svg,.round>.sub{display:none}.tags{margin-top:4px}.tags span{padding:1px 3px;font-size:12px}h1{font-size:19px;letter-spacing:1px}nav button{padding:7px 9px;font-size:13px}header,main{padding:12px}.row{gap:6px}.board svg{max-height:300px}.board h2{font-size:21px}.round{margin:0 0 10px}.track{gap:5px}.dot{height:24px;width:24px}.bottom{flex-wrap:wrap}.panel:not(.left),dialog{padding:13px}.card{padding:9px 0}.control button{width:40px;height:40px}.num{font-size:19px}.heat{padding:9px 12px}table{font-size:12px}th{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.stream{animation:none}}
+.intel,.desk,.trio{display:grid;gap:14px}.intel{grid-template-columns:repeat(4,1fr);margin:18px 0}.intel>div{background:#192938;border:1px solid #384d5f;padding:12px 16px;color:#adc0ce;font-size:13px;border-radius:11px}.intel h2{color:#fff2d9;margin:4px 0}.desk{grid-template-columns:260px 1fr 324px;align-items:start}.desk .panel{padding:15px}.desk .guild{margin-top:8px;padding:8px 10px}.desk .tags{margin:6px 0}.desk .tags span{padding:2px 3px}.desk .note{margin:5px 0}.desk .card{padding:9px 0}.card i{font-size:13px}.board svg{max-height:374px}.board h3{margin-top:8px}.compare{margin-top:15px}.trio{grid-template-columns:repeat(3,1fr)}.trio button{text-align:left;line-height:1.9}.intro button{flex-shrink:0}.orders .help{width:100%}.intro h2{margin:6px 0}.board .heat{padding:12px}.desk .control button{height:39px;width:36px}
+@media(max-width:1050px){.desk{grid-template-columns:1fr 310px}.desk>section:first-child{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.desk>section:first-child>h3,.desk>section:first-child>.note{grid-column:1/-1}.intel{grid-template-columns:repeat(2,1fr)}.trio{grid-template-columns:1fr}}
+@media(max-width:720px){.desk{display:flex;flex-direction:column}.desk>section{width:100%}.desk>section:first-child{grid-template-columns:repeat(2,1fr);padding:6px}.desk .guild{margin:0;padding:6px}.desk .guild small{display:inline}.desk .guild .sub{font-size:11px}.desk .guild .tags{gap:2px}.desk .tags span{font-size:11px;padding:2px 0}.board svg{max-height:205px}.intro{display:block}.intro .en{display:block}.intro h2{font-size:18px}.intro button{margin-top:6px;padding:5px 9px}.intel{gap:6px;margin:10px 0}.intel>div{padding:8px;font-size:12px}.intel h2{font-size:16px}.intel small{font-size:11px}.orders{position:relative}.orders>div:first-child{position:sticky;top:0;background:#111e2a;padding:7px 0;z-index:1}.desk>section:first-child>.note{display:none}.desk .control button{width:42px;height:43px}}
+</style>
+<header><div class=brand><svg width="43" height="47" viewBox="0 0 44 48"><path d="M22 2L42 13V35L22 46 2 35V13Z M9 17L22 25 35 17M22 25V39" stroke="#ffbd69" stroke-width="2.5" fill="none"/><path d="M15 15L22 6 29 15 22 20Z" fill="#ff9145"/></svg><div><h1>熔流議會</h1><div class=en>MOLTEN COUNCIL</div></div></div><nav><button onclick="help()">玩法</button><button onclick="historyView()">戰報</button><button onclick="setup()">新局</button></nav></header>
+<main id=game></main><dialog id=dlg></dialog>
+<script>
+const $=id=>document.getElementById(id),dlg=$('dlg'),names=['琥珀','青潮','紫晶','銀杉'],colors=['#ffbc6b','#69dfcd','#c1a6ff','#b4d5f4'],icons=['✦','◈','✶','⚒'],env=['緩冷','常溫','寒潮'],uv=[[.9,1.05],[1,1],[1.1,.95]],cache={},min=Math.min,max=Math.max,fmt=x=>x.toFixed(4)
+function trial(a,b,k,s){
+ let key=[a,b,k,s];if(cache[key])return cache[key]
+ let [u,v]=uv[s],D=0,M=0,L=0
+ for(let j=0;j<1000;j++){
+ let t=(j+.5)/1000,x=3.6*u*t*(1-t),y=4.8*u*t*t*(1-t),c=v*2.4*(1+.1*a)*max(0,1-t/(k+.025*a)),l=v*1.65*(1+.16*b)*max(0,1-t/(.8+.04*b)),r=v*1.4*max(0,1-t/.96),p=min(x,l)+min(y,r)
+ M+=max(0,p-c)/1000;L+=(x+y-p)/1000}
+ return cache[key]={D:M+L,M,L}}
+function plans(B){let out=[];for(let a=0;a<=4;a++)for(let b=0;b<=4;b++)for(let h=0;h<=2;h++)if(2*a+b+h<=B)out.push([a,b,h]);return out}
+const sum=p=>p.reduce((t,x)=>t+x[2],0),cost=([a,b,h])=>2*a+b+h
+function score(r,p){
+ let heat=sum(p),warm=heat>=r.goal,k=warm?.92:.8
+ let q=p.map(([a,b,h])=>trial(a,b,k,r.s)),best=min(...q.map(x=>x.D))
+ let pts=q.map(({D},i)=>Math.round(100*(uv[r.s][0]-D))+p[i][2]*r.reward+(D<=r.target?8:0)+(D-best<1e-9?5:0)+(r.B-cost(p[i]))*r.save)
+ return {heat,warm,k,q,pts}}
+function response(r,p,i){
+ let best=-1,opt
+ for(let x of plans(r.B)){let z=p.slice();z[i]=x;let n=score(r,z).pts[i];if(n>best){best=n;opt=x}}
+ return {best,opt}}
+function bots(r){
+ let p=[[1,1,1],[2,0,1],[1,1,2],[2,1,0]]
+ for(let i of [1,2,3]){
+ let v=-Infinity,choice
+ for(let x of plans(r.B)){let z=p.slice();z[i]=x;let o=score(r,z),n=o.pts[i]+[0,2*x[2],-1.5*cost(x),-40*o.q[i].D][i]+Math.random()*3
+ if(n>v){v=n;choice=x}}
+ p[i]=choice}
+ return p}
+let G;try{G=JSON.parse(localStorage.molten5)}catch{}
+function save(){try{localStorage.molten5=JSON.stringify(G)}catch{}}
+function start(n){G={n,score:[0,0,0,0],log:[],deck:[0,...[1,2,0,1,2].map(s=>[s,Math.random()]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]) ]};next()}
+function next(){
+ let t=G.log.length,s=G.deck[t],B=[6,5,7,6,8,6][t],last=G.log[t-1],base=[3,4,5,3,5,4][t],goal=base+(last?(last.o.warm?-1:1):0)
+ let r={s,B,goal,base,reward:[3,5,2,4,2,3][t],save:[1,1,3,1,2,2][t],target:Math.round((Math.min(...plans(B).map(([a,b])=>trial(a,b,.92,s).D))+.07)*100)/100}
+ G.r=r;G.p=bots(r);for(let i=0;i<G.n;i++)G.p[i]=[1,1,1];G.i=0;G.end=false;save();render();window.scrollTo(0,0)}
+function change(j,d){let p=G.p[G.i];p[j]+=d;save();render()}
+function commit(){
+ if(G.end)return results(G.log.length-1)
+ if(++G.i<G.n){save();render();window.scrollTo(0,0);return}
+ let {r,p}=G,o=score(r,p);o.pts.forEach((x,i)=>G.score[i]+=x);G.log.push({r,p,o});G.end=true;G.i=0;save();render();results(G.log.length-1)}
+function modal(t,v){dlg.innerHTML='<div class=row><h2>'+t+'</h2><button aria-label="關閉" onclick="dlg.close()">✕</button></div>'+v;if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
+function proceed(){dlg.close();next()}
+function bar(n,m,c='lit'){return '<div class=bar>'+Array.from({length:m},(_,j)=>'<b class="'+(j<n?c:'')+'"></b>').join('')+'</div>'}
+function board(a,b,w){
+function hex(x,y,r,z,top,side,line){
+ let path=Array.from({length:6},(_,j)=>[x+Math.cos(j*Math.PI/3)*r,y+Math.sin(j*Math.PI/3)*r*.65]).join(' ')
+ return '<polygon points="'+path+'" transform="translate(0 '+z+')" fill="'+side+'" stroke="#0b141d" stroke-width="3"/><polygon points="'+path+'" fill="'+top+'" stroke="'+line+'" stroke-width="2"/>'}
+function block(x,y,t,l,n){
+ return '<g transform="translate('+x+' '+y+')">'+hex(0,0,93,14,'url(#metal)','#12202e','#647784')+hex(0,-12,72,10,'#1c2936','#101823',t)+hex(0,-27,52,11,'#344454','#0d1824','#7a8992')+hex(0,-29,39,3,t,t,t)+'<text y="-21" style="font:bold 24px monospace" fill="#122333">'+n+'</text><text y="42" font-size="17" font-weight="bold" fill="#f9eee1">'+l+'</text></g>'}
+function pipe(d,n){return '<g fill="none" stroke-linejoin="round" stroke-linecap="round">'+['#0a121b','#917456','#362d29',n?'#f68733':'#557382',n?'#ffef96':'#8daaba'].map((c,i)=>'<path d="'+d+'" stroke="'+c+'" stroke-width="'+[36,31,27,10+n*3,4][i]+'" '+(i==4?'class="stream" stroke-dasharray="12 26"':'')+'/>').join('')+'</g>'}
+return `<svg viewBox="0 0 620 475" role="img" aria-label="鑄造棋盤，中央共用熔爐連到主路及兩支路"><defs>
+<linearGradient id="metal" x2="0.4" y2="1"><stop stop-color="#647782"/><stop offset="1" stop-color="#263744"/></linearGradient>
+<radialGradient id="lava"><stop stop-color="#fff8ac"/><stop offset=".6" stop-color="#ffb332"/><stop offset="1" stop-color="#f24b1a"/></radialGradient>
+<radialGradient id="halo"><stop stop-color="#fb7e20" stop-opacity=".45"/><stop offset="1" stop-color="#eb7020" stop-opacity="0"/></radialGradient></defs>
+<g text-anchor="middle">${[260,294].map(r=>'<ellipse cx="310" cy="245" rx="'+r+'" ry="'+r*.73+'" stroke="#60717a" opacity=".45" fill="none" stroke-dasharray="3 9"/>').join('')}
+${hex(310,248,297,24,'#162633','#080f19','#987453')}${hex(310,246,287,10,'#243746','#101c27','#b88e60')}
+${Array.from({length:7},(_,i)=>Array.from({length:9},(_,j)=>{let x=310+(i-3)*65,y=245+(j-4)*49+(i%2?0:24);return Math.abs(y-245)<142-Math.max(0,Math.abs(x-310)-100)*.65?hex(x,y,42,4,'#1c2c39','#0f1c25','#374955'):''}).join('')).join('')}
+${pipe('M310 155V293',a)}${pipe('M310 287L200 350H120',b)}${pipe('M310 287L420 350H500',1)}
+${block(310,285,'#ffbc65','主流道','A'+a)}${block(125,350,'#7fddcf','左支路','B'+b)}${block(495,350,'#acbfd1','右支路','固定')}
+<g transform="translate(0 -13)">${hex(310,149,108,18,'#45372e','#120f11','#d79b59')}${hex(310,129,92,18,'url(#metal)','#302e31','#e3ad70')}
+${Array.from({length:8},(_,i)=>{let x=310+74*Math.cos(i*Math.PI/4),y=111+43*Math.sin(i*Math.PI/4);return hex(x,y,18,12,'#ad7441','#4b3526','#f0b765')}).join('')}
+<circle cx="310" cy="91" r="150" fill="url(#halo)"/><ellipse cx="310" cy="110" rx="64" ry="38" fill="#452218" stroke="#ffe1a1" stroke-width="4"/><ellipse cx="310" cy="110" rx="57" ry="31" fill="url(#lava)"/>
+<path d="M309 124Q264 111 289 67Q289 95 304 88Q295 66 321 16Q314 57 337 72L342 50Q365 110 309 124" fill="#ff832b"/><path d="M311 122Q285 101 315 63Q314 81 326 95Q338 116 311 122" fill="#fff3a6"/>
+${Array.from({length:20},(_,i)=>'<circle cx="'+(240+i*37%143)+'" cy="'+(12+i*29%77)+'" r="'+(1+i%3)+'" fill="#ffc369"/>').join('')}
+<rect x="241" y="160" width="138" height="36" rx="18" fill="#0e1924" stroke="#c18c50"/><text x="310" y="184" font-size="18" font-weight="bold" fill="${w?'#ffbd69':'#a8dcfa'}">${w?'穩定保溫':'提早封閉'}</text>
+</g>${[0,1,2,3].map((i)=>'<g transform="translate('+[112,508,55,565][i]+' '+[139,139,241,241][i]+')">'+hex(0,0,37,7,colors[i],'#14202d','#efe1b9')+'<text y="9" font-size="26" fill="#152636">'+icons[i]+'</text></g>').join('')}</g></svg>`}
+const signed=v=>v>0?'+'+v:String(v),total=a=>a.reduce((x,y)=>x+y,0)
+function preview(x){
+ let {p,r,i,end}=G,z=p.slice();z[i]=x
+ let o=score(r,z),d=o.q[i].D,base=Math.round(100*(uv[r.s][0]-d)),order=d<=r.target?8:0,quality=d-min(...o.q.map(q=>q.D))<1e-9?5:0,
+ scores=o.pts.map((n,j)=>G.score[j]+(end?0:n)),lead=scores[i]-max(...scores.filter((_,j)=>i!=j))
+ return {...o,d,base,order,quality,scores,lead,x,mine:o.pts[i],group:total(o.pts)}
+}
+function put(a,b,h){if(G.end)return;G.p[G.i]=[a,b,h];save();render()}
+function allocation(x){return '主 '+x[0]+'　支 '+x[1]+'　火 '+x[2]}
+function rank(n){return n>0?'領先 '+n:n<0?'落後 '+(-n):'並列第一'}
+function render(){
+let {p,r,i,log,end}=G,x=p[i],[a,b,h]=x,o=preview(x),left=r.B-cost(x),t=log.length-(end?1:0),others=o.heat-h,need=max(0,r.goal-others),future=[3,4,5,3,5,4][t+1],later=i+1<G.n&&!end
+let opts=plans(r.B).map(preview)
+function choose(merit){return opts.reduce((v,w)=>merit(w)>merit(v)?w:v)}
+let candidates=[choose(z=>-z.d*10000+z.mine*.001),choose(z=>z.group*1000+z.mine),choose(z=>(r.B-cost(z.x))*1000+z.mine)]
+let fr=[0,1,2].map(v=>choose(z=>z.x[2]==v?z.mine*100-z.d:-Infinity))
+let high=choose(z=>z.mine*1000+z.lead),ahead=choose(z=>z.lead*1000+z.mine)
+let heater=need===0?'其他三席已足夠，你可以撤火換金。':need>2?'你最多投 2 火，獨自無法達標。':h<need?'你再投 '+(need-h)+' 火，就能讓全桌保溫。':h===need?'你是關鍵席！少投 1 火，全桌將提早封閉。':'你可撤回 '+(h-need)+' 火，仍能保溫。'
+let test=x.slice();test[2]=h?0:1
+let alt=preview(test),who=names[i],action=h?'撤回全部火種':'加 1 火'
+let tweaks=[0,1,2].map(j=>{let y=x.slice();y[j]++;return y[j]>(j==2?2:4)?'已滿級':cost(y)>r.B?'還差 '+(cost(y)-r.B)+' 金':'升級後 '+signed(preview(y).mine-o.mine)+' 分'})
+$('game').innerHTML=`<div class="row intro"><div><div class=en>ROUND　0${t+1}　/　06　 ·　 ${G.n} 人與 ${4-G.n} 位電腦</div><h2>你是${who}鑄造師，六輪總聲望最高就獲勝</h2><div class=sub>用金幣改良自己的鑄件，或投火給全桌保溫。缺口是沒補到的金屬量，越小得分越高。每輪金幣重發。</div></div><button onclick="guide()">帶我玩一輪</button></div>
+<div class="intel">
+<div><small>本輪預算</small><h2>${r.B} 金　<strong>剩 ${left}</strong></h2>已用 ${cost(x)} 金，餘金每枚 +${r.save} 分</div>
+<div><small>${env[r.s]} ・ ${['需求較低，供液較多','供需正常','需求增加，供液減少'][r.s]}</small><h2>缺口 ≤ ${r.target} <i>+8</i></h2>需求 ×${uv[r.s][0]}　供液 ×${uv[r.s][1]}</div>
+<div><small>公共資源 ・ 你投 ${h}，別人投 ${others}</small><h2>${o.heat} / ${r.goal} 火　<strong>${o.warm?'保溫成功':'缺 '+(r.goal-o.heat)+' 火'}</strong></h2>${t<5?'下輪需 '+(future+(o.warm?-1:1))+' 火（成功 '+(future-1)+'，失敗 '+(future+1)+'）':'最後一輪，爐火不再延續'}</div>
+<div><small>${end?'已結算':'按目前配置預估'} ・ 總分 ${o.scores[i]}</small><h2><strong>+${o.mine} 分</strong>　${rank(o.lead)}</h2>${later?'後手仍可改變全桌結果':'與最強對手比較累積聲望'}</div></div>
+<div class=desk>
+<section class=panel><h3>①　看對手怎麼出</h3><div class=note>金幣各自使用，爐火四席共享。下方為${end?'實得':'預估'}本輪分數。</div>
+${names.map((n,j)=>`<div class="guild ${j===i?'mine':''}"><div class=row><div class=seal style="--c:${colors[j]}">${icons[j]}</div><div class=fill><b style="color:${colors[j]}">${n}</b> <small>${j>=G.n?'電腦':end?'結算':j===i?'你':j<i?'鎖定':'待選'}</small><div class=sub>累積 ${G.score[j]}</div></div><b class=num>+${o.pts[j]}</b></div><div class=tags><span>主 ${p[j][0]}</span><span>支 ${p[j][1]}</span><span class=gold>火 ${p[j][2]}</span><span>餘 ${r.B-cost(p[j])}</span></div><div class=sub>缺口 ${fmt(o.q[j].D)} ・ ${o.q[j].D<=r.target?'可交貨':'未達標'}</div></div>`).join('')}</section>
+<section class="board"><h3>${['暖風谷地','靜夜工坊','霜雪山口'][r.s]}　·　${who}的流道</h3>${board(a,b,o.warm)}<div class=heat><div class=row><b>共同爐火</b><strong>${o.heat} / ${r.goal} 火</strong></div>${bar(o.heat,max(r.goal,o.heat))}<b>${heater}</b><div class=note>${cost(test)<=r.B?action+'會讓你 '+signed(alt.mine-o.mine)+' 分，其他三席合計 '+signed(alt.group-alt.mine-o.group+o.mine)+' 分。':'投火前要先釋出 1 金。'}<br>同一設計的缺口，保溫 <i>${fmt(trial(a,b,.92,r.s).D)}</i>，失溫 <strong>${fmt(trial(a,b,.8,r.s).D)}</strong>。</div></div></section>
+<section class="panel orders"><div class=row><h3>②　分配金幣</h3><strong>剩 ${left} / ${r.B} 金</strong></div>${bar(left,r.B,'cool')}
+${['主流道','左支路','共用火種'].map((n,j)=>`<div class=card><div class=fill><b>${n} ・ ${j?1:2} 金</b><div class=sub>${['提高兩支路共用的供液量','改善左側供液瓶頸','每火 +'+r.reward+' 分，達標才保溫'][j]}</div><i>${end?'已鎖定':tweaks[j]}</i></div><div class=control><button aria-label="減少${n}" onclick="change(${j},-1)" ${!x[j]||end?'disabled':''}>−</button>${x[j]}<button aria-label="增加${n}" onclick="change(${j},1)" ${end||left<(j?1:2)||x[j]>=(j==2?2:4)?'disabled':''}>＋</button></div></div>`).join('')}
+<div class=forecast><div class=row>缺口 ${fmt(o.d)} <i>${o.order?'達標交貨':'超標 '+fmt(o.d-r.target)}</i></div><div class=note>品質 ${o.base} ＋ 交貨 ${o.order} ＋ 最低缺口 ${o.quality}<br>＋ 火種 ${h*r.reward} ＋ 餘金 ${left*r.save}</div><div class=row><b>本輪聲望</b><strong class=num>+${o.mine}</strong></div></div>
+<button class=cta onclick="commit()">${end?'查看本輪戰報':later?'鎖定，交給'+names[i+1]:'確認配置　開爐 →'}</button><button class=help onclick="lab()">查看所有流道配置與限制 ↗</button></section></div>
+${end?'':`<section class="panel compare"><div class=row><h3>③　比較投火策略</h3><button onclick="lab()">完整比較</button></div><p class=note><strong>本輪最高可拿 ${high.mine} 分，累積${rank(high.lead)}。</strong> ${ahead.lead>high.lead?'若以拉開差距為優先，'+allocation(ahead.x)+' 可得 '+ahead.mine+' 分，累積'+rank(ahead.lead)+'。因為爐火也會改變對手的分數。':'目前最高分配置也能取得最有利的分差。'}<br>每種火種數量下，列出你本輪得分最高的配置。同分選缺口小的。點選可試排，開爐前都能改。</p><div class=trio>${fr.map(z=>`<button class="${String(x)==String(z.x)?'mine':''}" onclick="put(${z.x})"><div class=row><b>${allocation(z.x)}</b><strong>${z.warm?'保溫':'失溫'}</strong></div>個人 ${z.mine} 分（${signed(z.mine-o.mine)}）・ 全桌 ${z.group} 分<br><small>缺口 ${fmt(z.d)}　累積${rank(z.lead)}　${String(x)==String(z.x)?'已選':'試排 →'}</small></button>`).join('')}</div>
+<div class=note>若追求全桌總分，保持別人不動，你可選 <b>${allocation(candidates[1].x)}</b>，全桌 ${candidates[1].group} 分，你得 ${candidates[1].mine} 分。 <button class=help onclick="put(${candidates[1].x})">試排團隊方案</button></div><button onclick="document.querySelector('.orders').scrollIntoView({block:'center'})">回到金幣分配與開爐 ↑</button></section>`}`
+}
+function guide(){
+let {r,i,p,end}=G
+modal('第一件鑄件怎麼做？',`<p>你是${names[i]}公會。四家共用一座爐子，各自交貨。你要在六輪後拿最多聲望。</p><h3>1　先看火種差幾枚</h3>大家共需 ${r.goal} 火，另外三席投了 ${sum(p)-p[i][2]} 火。失溫時金屬提早凝固，四家的流道都可能來不及補滿。<h3>2　花錢降低缺口</h3>缺口就是沒補到的金屬量。本輪低於或等於 ${r.target} 加 8 分，全桌最低再加 5 分。如果升級支路沒有改善，主路可能先卡住了。<h3>3　比較再開爐</h3>看下方三種投火策略。比較自己與全桌的分數，想想多投一火會不會也讓對手交貨。戰報可推演其他人跟著換招後的結果。<p><button class=cta onclick="dlg.close();document.querySelector('.${end?'orders':'compare'}').scrollIntoView({behavior:'smooth'})">${end?'回到結算':'試排三種策略'}</button></p>`)}
+function lab(){
+ let {p,r,i}=G,[a,b,h]=p[i]
+ function line(x){let z=p.slice();z[i]=x;let o=score(r,z),q=o.q[i];return '<tr><td>'+x.join(' / ')+'</td><td>'+fmt(q.L)+'</td><td>'+fmt(q.M)+'</td><td>'+fmt(q.D)+'</td><td>'+o.pts[i]+'</td></tr>'}
+ let alts=plans(r.B).filter(x=>x[2]==h).sort((x,y)=>trial(...x.slice(0,2),.8,r.s).D-trial(...y.slice(0,2),.8,r.s).D)
+ modal('設計比較室',`<p>鎖定其他席次與自己的火種。第一列是目前設計，下方列出所有可負擔方案。缺口越小越好。</p><table><tr><th>主 / 支 / 火</th><th>支路限制</th><th>主路追加</th><th>總缺口</th><th>分</th></tr><tbody class=gold>${line(p[i])}</tbody>${alts.map(line).join('')}</table><p>先扣除支路無法接收的需求，再計入主路不足的部分。兩項相加是總缺口，分解順序會影響歸因。</p><p>目前設計若正常保溫，缺口為 ${fmt(trial(a,b,.92,r.s).D)}。若提早封閉，缺口為 ${fmt(trial(a,b,.8,r.s).D)}。</p>`)
+}
+function results(j){
+let {r,p,o}=G.log[j],last=j===5
+let diff=p.map((x,i)=>response(r,p,i)),stable=diff.every((v,i)=>v.best===o.pts[i])
+modal('第 '+(j+1)+' 輪 ・ '+(o.warm?'保溫成功':'爐溫不足'),`
+${last?'<h3>終局冠軍　'+names.filter((n,i)=>G.score[i]===max(...G.score)).join('、')+'　'+max(...G.score)+' 分</h3><p>'+names.map((n,i)=>n+' '+G.score[i]).join('　')+'</p>':''}
+<p>${env[r.s]}，火種 ${o.heat} / ${r.goal}，封閉係數 ${o.k}。<strong>缺口 ≤ ${r.target} 可交貨。</strong></p>
+<table><tr><th>席次</th><th>主 / 支 / 火</th><th>缺口</th><th>得分</th><th>單方最佳回應</th></tr>
+${p.map((x,i)=>'<tr><td style="color:'+colors[i]+'">'+names[i]+'</td><td>'+x.join(' / ')+'</td><td>'+fmt(o.q[i].D)+(o.q[i].D<=r.target?' ✓':'')+'</td><td>+'+o.pts[i]+'</td><td>'+(diff[i].best===o.pts[i]?'<i>已最佳</i>':diff[i].opt.join('/')+' ↑'+(diff[i].best-o.pts[i]))+'</td></tr>').join('')}</table>
+<div class=log><b>這輪為什麼得這些分？</b>${p.map((x,i)=>{let v=Math.round(100*(uv[r.s][0]-o.q[i].D)),w=o.q[i].D<=r.target?8:0,f=x[2]*r.reward,b=(r.B-cost(x))*r.save;return '<div class=note>'+names[i]+'　品質 '+v+' ＋ 交貨 '+w+' ＋ 最低缺口 '+(o.pts[i]-v-w-f-b)+' ＋ 火 '+f+' ＋ 餘金 '+b+'</div>'}).join('')}</div><h3>${stable?'本輪達成純策略納許均衡':'仍有席次能單獨提高得分'}</h3><p>固定另外三席，逐一重算所有配置，包含火種改變全桌供液與排名的效果。這只檢驗單輪得分，未計入下輪影響。</p>
+<div class=log><b>平衡求解</b><div id=solve>讓四席輪流改用能提高分數的最佳回應，觀察策略是否穩定。</div><button onclick="solve(${j})">推演至穩定或循環</button></div>
+${j===G.log.length-1&&G.end?'<button class=cta onclick="'+(last?'setup()':'proceed()')+'">'+(last?'再開一局':'進入第 '+(j+2)+' 輪 →')+'</button>':''}`)
+}
+function solve(j){
+ let {r,p}=G.log[j],z=p.slice(),seen=new Set(),msg='',steps=[]
+ for(let k=0;k<80;k++){
+ let key=z.join();if(seen.has(key)){msg='偵測到循環。這條路徑未收斂，無法據此判斷是否存在均衡。';break}seen.add(key)
+ let fixed=true
+ for(let i=0;i<4;i++){let {best,opt}=response(r,z,i),n=score(r,z).pts[i];if(best>n){fixed=false;steps.push(names[i]+' '+z[i].join('/')+' → '+opt.join('/')+'（+'+(best-n)+'）');z[i]=opt}}
+ if(fixed){msg='找到單輪純策略納許均衡';break}}
+ let o=score(r,z)
+ $('solve').innerHTML='<p><i>'+(msg||'達 80 輪上限，未確認均衡')+'</i></p>'+z.map((x,i)=>names[i]+' '+x.join('/')+'　'+o.pts[i]+' 分').join('<br>')+'<p>全桌分數 '+G.log[j].o.pts.reduce((a,b)=>a+b)+' → '+o.pts.reduce((a,b)=>a+b)+'。均衡不保證總分最高，推演不改實際分數。</p><details><summary>查看 '+steps.length+' 次換招</summary>'+steps.join('<br>')+'</details>'
+}
+function historyView(){modal('歷輪戰報',G.log.map(({r,o},j)=>'<div class="row log">第 '+(j+1)+' 輪　'+env[r.s]+'　火 '+o.heat+'/'+r.goal+'<button onclick="results('+j+')">復盤</button></div>').join('')||'<p>完成第一次開爐後，就能逐輪查看各席得分與替代策略。</p>')}
+function setup(){modal('新局設定','<p>四席同桌，選擇真人席數。其餘由電腦出招。開局將取代本機戰報。</p><div class=grid>'+[1,2,3,4].map(n=>'<button onclick="dlg.close();start('+n+')">'+n+' 人'+(n===1?'・單人挑戰':'・同機輪流')+'</button>').join('')+'</div>')}
+function help(){modal('議會手冊',`<h3>先試一手</h3><p>首席是琥珀。按＋、− 分配金幣，比較圖紙上的缺口與得分。如果全桌剛好達標，試著收回一枚火種，看看所有人是否都受影響。六輪累積聲望最高者勝，同分共享勝利。</p>
+<h3>01　公開配置</h3><p>預設一人對三席電腦，從「新局」可改成同機輪流。電腦先公開提案，真人依序鎖定，後手可見前手。電腦偏好保溫、節約或精度，會根據起始配置試算並加入少量隨機性。未出招的人暫以 1/1/1 預估。</p>
+<h3>02　個人流道，共同爐火</h3><p>主路每級 2 金，左支路每級 1 金，上限各 4 級。右支路固定。每席最多投 2 枚火種，每枚 1 金。達標時全桌封閉係數 0.92，未達標為 0.80。前一輪成功讓下輪基準門檻減 1，失敗則加 1。六輪基準為 3、4、5、3、5、4。每輪重新配金，餘金不繼承。</p>
+<h3>03　聲望與訂單</h3><p>基礎分為 100 ×（需求係數 − 缺口），四捨五入。達標交貨 +8，缺口全桌最低 +5，並列皆得。另加當輪火種及餘金獎勵。訂單門檻取本輪正常保溫下個人可達最小缺口加 0.07，四捨五入至兩位。</p>
+<h3>04　用戰報驗證策略</h3><p>先找自己換招能多拿幾分，再讓各席輪流最佳回應。當每席都無法單獨提高當輪分數，就達到單輪純策略納許均衡。你也可以犧牲本輪分數換取下輪較低的門檻。</p>
+<details><summary>論文模型與遊戲假設</summary><p>依《精密鑄造的動態補縮與設計決策》合成算例，時間分 1,000 段取中點。每段最大供液為 min(主路容量, min(左需,左容量)+min(右需,右容量))。需求扣除供液並積分即缺口。缺口無因次，與實際缺陷率不同。</p><p>每局緩冷、常溫、寒潮各兩次，首輪緩冷，其餘洗牌。爐火、天氣命名、金幣、門檻與聲望皆為遊戲規則。各公會獨立套用同一組流道方程，共享封閉條件。頁面在瀏覽器允許時自動保存進度。</p></details>`)}
+if(!G)start(1);else render()
+</script></html>
